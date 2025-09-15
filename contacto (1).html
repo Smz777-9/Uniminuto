@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto - Unimec IPS</title>
+    <link rel="stylesheet" href="Estilos.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>© Unimec IPS</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="mision.html">Misión</a>
+            <a href="vision.html">Visión</a>
+            <a href="valores.html">Valores</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="Quienes-somos.html">Quienes-somos</a>
+            <a href="contacto.html">contacto</a>
+    </header>
+    <main>
+        <h2>Contacto</h2>
+        <p>Tel: : (602) 7377137<br>Correo: contacto@unimecips.com<br>Dirección:
+            Carrera 34 # 19-79 Edificio Platinum, Pasto, Colombia</p>
+        <form onsubmit="event.preventDefault();alert('Gracias por tu mensaje');this.reset();">
+            <p><input type="text" placeholder="Nombre" required></p>
+            <p><input type="email" placeholder="Correo" required></p>
+            <p><textarea placeholder="Mensaje" required></textarea></p>
+            <p><button type="submit">Enviar</button></p>
+        </form>
+    </main>
+    <footer> <span id="year"></span> Unimec IPS — Todos los derechos reservados</footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+
+</html>

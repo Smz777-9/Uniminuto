@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto - uniminuto</title>
+    <link rel="stylesheet" href="Estilos.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>UniMinuto</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="valores.html">Valores</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="Quienes-somos.html">Quienes-somos</a>
+            <a href="contacto.html">contacto</a>
+    </header>
+    <main>
+        <h2>Contacto</h2>
+        <p>Tel: :01 8000 11 93 90<br>Correo:direccion.juridica@uniminuto.edu<br>Dirección:
+            Carrera 73A No. 81B  70.
+            Edificio Diego Jaramillo - Piso 7 Colombia</p>
+        <form onsubmit="event.preventDefault();alert('Gracias por tu mensaje');this.reset();">
+            <p><input type="text" placeholder="Nombre" required></p>
+            <p><input type="email" placeholder="Correo" required></p>
+            <p><textarea placeholder="Mensaje" required></textarea></p>
+            <p><button type="submit">Enviar</button></p>
+        </form>
+    </main>
+    <footer> <span id="year"></span> UniMinuto — Tu oportunidad, tu futuro, tu UNIMINUTO</footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+
+   
+
+</body>
+
+</html>
